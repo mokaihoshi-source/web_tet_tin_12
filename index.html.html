@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<!-- =========================================================================
+     BÀI 7: HTML VÀ CẤU TRÚC TRANG WEB
+- Khai báo <!DOCTYPE html> cho biết đây là tài liệu HTML5.
+- Thẻ <html> bao bọc toàn bộ nội dung trang web, lang="vi" khai báo tiếng Việt.
+     ========================================================================= -->
+<html lang="vi">
+<head>
+    <!-- Phần đầu <head> chứa các thông tin mô tả trang web -->
+    <meta charset="utf-8"> <!-- Khai báo bảng mã UTF-8 để hiển thị tiếng Việt có dấu -->
+    <title>Tết Nguyên Đán Việt Nam</title>
+</head>
+
+<!-- Phần thân <body> chứa toàn bộ nội dung hiển thị trên trình duyệt -->
+<body>
+
+    <!-- =====================================================================
+         BÀI 7 & BÀI 8: KHỐI TIÊU ĐỀ TRANG WEB (<div>, <h1>, <p>, <hr>)
+         ===================================================================== -->
+    <div id="dau-trang">
+        <h1>🌸 HƯƠNG SẮC TẾT NGUYÊN ĐÁN VIỆT NAM 🧧</h1>
+    </div>
+
+    <hr> <!-- Thẻ <hr> tạo đường kẻ ngang phân tách các phần nội dung -->
+
+    <!-- =====================================================================
+         BÀI 10: TẠO SIÊU LIÊN KẾT (Thẻ <a> và thuộc tính href, id, target)
+- Liên kết nội bộ: trỏ tới thuộc tính id của các phần trong cùng trang (#...)
+- Liên kết ngoài: trỏ tới địa chỉ trang web khác, dùng target="_blank" để mở tab mới
+         ===================================================================== -->
+    <div>
+        <h2>📌 MỤC LỤC TRANG WEB</h2>
+        <ul>
+            <li><a href="#gioi-thieu">1. Ý nghĩa ngày Tết Nguyên Đán</a></li>
+            <li><a href="#phong-tuc">2. Phong tục truyền thống &amp; Cách gói bánh chưng</a></li>
+            <li><a href="#am-thuc">3. Bảng tổng hợp ẩm thực Tết 3 miền</a></li>
+            <li>
+                <a href="https://vi.wikipedia.org/wiki/T%E1%BA%BFt_Nguy%C3%AAn_%C4%90%C3%A1n" target="_blank">
+4. Tìm hiểu thêm về Tết Nguyên Đán trên Wikipedia (Mở tab mới)
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <hr>
+
+    <!-- =====================================================================
+         BÀI 8: ĐỊNH DẠNG VĂN BẢN
+- Thẻ tiêu đề: <h2>, <h3>
+- Thẻ đoạn văn: <p>, ngắt dòng: <br>
+- Thẻ định dạng chữ: <strong> (in đậm nhấn mạnh), <em> (in nghiêng nhấn mạnh),
+           <u> (gạch chân), <mark> (tô sáng chữ)
+         ===================================================================== -->
+    <div id="gioi-thieu">
+        <h2>🏮 1. Ý NGHĨA THIÊNG LIÊNG CỦA TẾT CỔ TRUYỀN</h2>
+        <p>
+            <strong>Tết Nguyên Đán</strong> (còn gọi là <em>Tết Cả</em>, <em>Tết Ta</em> hay <em>Tết Âm lịch</em>) là lễ hội truyền thống lớn nhất, lâu đời nhất và mang đậm bản sắc văn hóa của dân tộc Việt Nam.
+        </p>
+        <p>
+            Từ <u>"Nguyên"</u> có nghĩa là sự khởi đầu, <u>"Đán"</u> có nghĩa là buổi sáng sớm. Vì vậy, <strong>Tết Nguyên Đán</strong> chính là <mark>buổi sáng đầu tiên của một năm mới</mark>, đánh dấu sự giao hòa giữa trời đất và lòng người.<br>
+            Đây là dịp để con cháu đi xa trở về sum họp bên gia đình, thắp nén hương tưởng nhớ tổ tiên và trao nhau những lời chúc <strong>An khang – Thịnh vượng – Vạn sự như ý</strong>.
+        </p>
+    </div>
+
+    <hr>
+
+    <!-- =====================================================================
+         BÀI 9: TẠO DANH SÁCH
+1. Danh sách không thứ tự: <ul> và <li>
+2. Danh sách có thứ tự: <ol> và <li>
+3. Danh sách mô tả: <dl>, <dt>, <dd>
+         ===================================================================== -->
+    <div id="phong-tuc">
+        <h2>🎋 2. PHONG TỤC NGÀY TẾT &amp; CÁCH GÓI BÁNH CHƯNG</h2>
+
+        <!-- 9.1 Danh sách không thứ tự <ul> -->
+        <h3>2.1. Những phong tục đẹp trong dịp Tết</h3>
+        <ul>
+            <li><strong>Cúng ông Công, ông Táo (23 tháng Chạp):</strong> Tiễn Táo quân về trời báo cáo việc gia đình trong suốt một năm.</li>
+            <li><strong>Dọn dẹp, trang trí nhà cửa:</strong> Chưng hoa đào (miền Bắc), hoa mai (miền Nam), bày mâm ngũ quả và treo câu đối đỏ.</li>
+            <li><strong>Xông đất đầu năm:</strong> Người đầu tiên bước vào nhà sau giao thừa mang theo lời chúc may mắn cho cả gia đình.</li>
+            <li><strong>Chúc Tết và Mừng tuổi (Lì xì):</strong> Con cháu chúc thọ ông bà, người lớn tặng phong bao lì xì đỏ cầu chúc trẻ nhỏ hay ăn chóng lớn, học giỏi.</li>
+        </ul>
+
+        <!-- 9.2 Danh sách có thứ tự <ol> -->
+        <h3>2.2. Quy trình 5 bước gói Bánh Chưng xanh</h3>
+        <ol type="1">
+            <li><strong>Chuẩn bị nguyên liệu:</strong> Rửa sạch lá dong, ngâm gạo nếp 6–8 tiếng, đãi sạch đỗ xanh đồ chín và ướp thịt ba chỉ với hành, tiêu.</li>
+            <li><strong>Xếp lá vào khuôn:</strong> Gấp lá dong vuông vắn, xếp 4 góc lá vào khuôn gỗ sao cho mặt xanh đậm hướng ra ngoài.</li>
+            <li><strong>Đổ nhân bánh:</strong> Rải lần lượt một lớp gạo nếp, một lớp đỗ xanh, đặt miếng thịt ba chỉ vào giữa rồi phủ tiếp đỗ xanh và gạo nếp lên trên.</li>
+            <li><strong>Gói và buộc lạt:</strong> Gấp mép lá gọn gàng, dùng lạt giang mềm buộc chặt theo hình chữ thập tạo khối vuông vắn.</li>
+            <li><strong>Luộc bánh và ép ráo:</strong> Xếp bánh vào nồi lớn, đổ ngập nước và luộc liên tục từ 10–12 tiếng, sau đó vớt ra rửa sạch và ép ráo nước.</li>
+        </ol>
+
+        <!-- 9.3 Danh sách mô tả <dl>, <dt>, <dd> -->
+        <h3>2.3. Giải nghĩa một số biểu tượng ngày Tết</h3>
+        <dl>
+            <dt><strong>Bánh chưng – Bánh giầy:</strong></dt>
+            <dd>Bánh chưng hình vuông tượng trưng cho Đất, bánh giầy hình tròn tượng trưng cho Trời, thể hiện triết lý "Trời tròn Đất vuông" và lòng biết ơn tổ tiên.</dd>
+
+            <dt><strong>Bao lì xì màu đỏ:</strong></dt>
+            <dd>Màu đỏ tượng trưng cho sự cát tường, thịnh vượng và may mắn; tiền mừng tuổi bên trong gọi là "tiền mở hàng" lấy may đầu năm.</dd>
+
+            <dt><strong>Cây nêu ngày Tết:</strong></dt>
+            <dd>Cây tre cao dựng trước sân nhà từ 23 tháng Chạp đến mùng 7 tháng Giêng để trừ tà ma và cầu mong mùa màng bội thu.</dd>
+        </dl>
+    </div>
+
+    <hr>
+
+    <!-- =====================================================================
+         BÀI 10: TẠO BẢNG (<table>, <caption>, <tr>, <th>, <td>)
+- Sử dụng thuộc tính border="1" để hiển thị đường viền bảng rõ ràng
+- Sử dụng thuộc tính colspan (gộp cột) và rowspan (gộp hàng)
+         ===================================================================== -->
+    <div id="am-thuc">
+        <h2>🍲 3. BẢNG TỔNG HỢP ĐẶC TRƯNG TẾT BA MIỀN</h2>
+        <p>Mỗi vùng miền trên dải đất hình chữ S đều có những nét đặc trưng riêng trong ngày Tết cổ truyền:</p>
+
+        <table border="1" cellpadding="8" cellspacing="0" width="100%">
+            <caption><strong>Bảng 1: So sánh phong tục và ẩm thực Tết Nguyên Đán ở 3 miền Việt Nam</strong></caption>
+            <tr>
+                <th>Vùng Miền</th>
+                <th>Hoa Đặc Trưng</th>
+                <th>Món Ăn Truyền Thống</th>
+                <th>Mâm Ngũ Quả &amp; Ý Nghĩa</th>
+            </tr>
+            <tr>
+                <td><strong>Miền Bắc</strong></td>
+                <td>Hoa đào phai, đào bích, cây quất cảnh.</td>
+                <td>Bánh chưng xanh, giò lụa, thịt đông, dưa hành muối, nem rán.</td>
+                <td>Chuối xanh, bưởi vàng, đào, hồng, quýt (tượng trưng cho Ngũ hành).</td>
+            </tr>
+            <tr>
+                <td><strong>Miền Trung</strong></td>
+                <td rowspan="2">Hoa mai vàng, hoa cúc mâm xôi, hoa vạn thọ.</td> <!-- Gộp 2 hàng vì miền Trung và miền Nam đều chuộng hoa mai, hoa cúc -->
+                <td>Bánh tét, dưa món, nem chua, tré, thịt ngâm nước mắm.</td>
+                <td>Bày trí trang nghiêm, hài hòa các loại trái cây địa phương tươi ngon.</td>
+            </tr>
+            <tr>
+                <td><strong>Miền Nam</strong></td>
+                <td>Bánh tét nhân đậu thịt (hoặc nhân chuối), thịt kho tàu, canh khổ qua nhồi thịt.</td>
+                <td><em>"Cầu – Dừa – Đủ – Xoài – Sung"</em> (Cầu vừa đủ xài sung túc).</td>
+            </tr>
+            <tr>
+                <td colspan="4" align="center">
+                    <em><strong>Điểm chung:</strong> Dù ở bất kỳ miền nào, Tết Việt luôn đề cao tinh thần đoàn viên, hiếu kính tổ tiên và hướng về cội nguồn.</em>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <hr>
+
+    <!-- =====================================================================
+         CHÂN TRANG & LIÊN KẾT QUAY LẠI ĐẦU TRANG (Bài 10)
+         ===================================================================== -->
+    <div>
+        <p align="center">
+            <a href="#dau-trang"><strong>⬆️ Quay lại đầu trang</strong></a>
+        </p>
+        <p align="center">
+            <em>Trang web giới thiệu văn hóa Tết Nguyên Đán Việt Nam - Thực hành Tin học 12 (Kết nối tri thức)</em>
+        </p>
+    </div>
+
+</body>
+</html>
